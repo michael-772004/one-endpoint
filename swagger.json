@@ -1,0 +1,19 @@
+{
+    "openapi" : "3.0.0",
+    "info" : {
+        "title" : "Todo application",
+        "version" : "0.0.1"
+    },
+    "paths":{
+        "/api/get-all-todos":{
+            "get":{
+                "summary ": "It will return all the list in todo",
+                "responses":{
+                    "200":{
+                        "description":"successfully created"
+                    }
+                }
+            }
+        }
+    }
+}
